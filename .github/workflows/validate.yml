@@ -50,7 +50,7 @@ jobs:
 
       - name: Run validation
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/validate.mjs
 
       # The false-positive gate. Rules that flag too much pre-2022 human
