@@ -97,8 +97,18 @@ async function review(items) {
   return accepted;
 }
 
-const phrasesOk = await review(gate.phrases);
-const vocabOk = await review(gate.vocab);
+// A failed review call (no API credit, outage) adds no candidates and leaves the
+// discovery files unprocessed, so the next run reviews them. The gate and the
+// push of the repo rules still run.
+let phrasesOk = [], vocabOk = [], reviewFailed = false;
+try {
+  phrasesOk = await review(gate.phrases);
+  vocabOk = await review(gate.vocab);
+} catch (err) {
+  reviewFailed = true;
+  phrasesOk = []; vocabOk = [];
+  console.warn(`Model review failed, no candidates added: ${String(err.message).slice(0, 200)}`);
+}
 console.log(`Model review: ${phrasesOk.length}/${gate.phrases.length} phrases, ${vocabOk.length}/${gate.vocab.length} vocab kept`);
 
 if (DRY) {
@@ -120,5 +130,5 @@ if (changed) {
 } else {
   console.log('No rules changes.');
 }
-ledger.files = [...ledger.files, ...pending].sort();
+if (!reviewFailed) ledger.files = [...ledger.files, ...pending].sort();
 writeJson(LEDGER, ledger);
