@@ -25,13 +25,21 @@ jobs:
       - name: Restore human eval corpus
         uses: actions/cache@v4
         with:
-          path: .corpus/human.jsonl
-          key: human-corpus-${{ hashFiles('config/eval-human-sources.json', 'scripts/corpus/blocks.mjs') }}
+          path: |
+            .corpus/human.jsonl
+            .corpus/human-c4.jsonl
+            .corpus/c4
+            .corpus/arena-*.parquet
+            .corpus/ai
+          key: eval-corpus-${{ hashFiles('config/eval-human-sources.json', 'config/eval-github-ai.json', 'scripts/corpus/*.mjs') }}
 
       # Discovery still runs without the corpus; validation fails closed on it.
       - name: Fetch human eval corpus
         continue-on-error: true
-        run: node scripts/corpus/fetch-human.mjs
+        run: |
+          node scripts/corpus/fetch-human.mjs
+          node scripts/corpus/fetch-c4.mjs
+          node --max-old-space-size=8192 scripts/corpus/fetch-arena.mjs
 
       - name: Run discovery
         env:

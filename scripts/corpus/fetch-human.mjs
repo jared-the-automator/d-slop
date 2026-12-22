@@ -1,7 +1,9 @@
 // Fetches the human eval corpus listed in config/eval-human-sources.json into
 // .corpus/human.jsonl (git-ignored: the texts belong to their authors).
 // Every source predates 2022-01-01, before public chat-model access.
-// Usage: node scripts/corpus/fetch-human.mjs [--min-docs N]
+// Usage: node scripts/corpus/fetch-human.mjs [--min-docs N] [--wayback]
+// Marketing and essay pages come from C4 (fetch-c4.mjs). archive.org rate-limits
+// hard enough to stall CI for hours, so the Wayback manifest runs only with --wayback.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -87,7 +89,7 @@ for (const s of manifest.sources.filter(x => x.type === 'stackexchange')) {
 // Wayback snapshots: take the first `want` usable pages per prefix.
 // The archive rate-limits hard, so requests run one at a time and progress is saved after each prefix.
 checkpoint('fast sources');
-await pool([...waybackGroups.entries()], 1, async ([prefix, group]) => {
+if (process.argv.includes('--wayback')) await pool([...waybackGroups.entries()], 1, async ([prefix, group]) => {
   let got = 0;
   for (const s of group) {
     if (got >= s.want) break;

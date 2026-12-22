@@ -32,6 +32,9 @@ export const STRUCTURE_PATTERNS: Record<string, RegExp> = {
   legacyPuffery: /\b(?:a (?:true |powerful |lasting )?testament to|(?:plays?|played|playing) an? (?:vital|crucial|pivotal|key|significant|important|central|essential) role|enduring (?:legacy|appeal|influence)|(?:rich|vibrant) (?:history|heritage|tapestry|cultural)|deeply rooted|continues? to (?:shape|inspire|captivate|resonate|thrive)|left an indelible|indelible mark|stands? as a (?:symbol|reminder|beacon))/gi,
   // Vague attributions: "experts say", "observers note"
   vagueAttribution: /\b(?:experts|observers|critics|analysts|industry (?:experts|observers|reports)|some (?:critics|experts|scholars)) (?:say|note|argue|suggest|believe|have (?:noted|argued|praised|highlighted))\b/gi,
+  // Block that opens with a short label: "Why it works: ...". Bold labels lose their
+  // markup in page text, so the colon is what remains. 22% of frontier-model blocks, 2% of human.
+  labelOpener: /^(?:[A-Z][\w'’-]*(?: [\w'’&-]+){0,3}):\s+[A-Z"“]/g,
   // Emoji at the start of a line or list item
   emojiBullet: /^\s*(?:[-*•]\s*)?\p{Extended_Pictographic}/gmu,
 };

@@ -1,9 +1,9 @@
 {
-  "$comment": "False-positive gate for any rules push. Measured on the held-out test split, 2026-12-22: legacy at 0.20 flags 0.6% of human blocks and 3.2% of human pages; engine2 at 0.25 flags 0.5% and 2.4%, and catches 33.6% of AI docs. Live v4 fails this gate.",
+  "$comment": "False-positive gate for any rules push. Measured on the held-out test split, 2026-12-22, with C4 pages, LMArena answers and Dec 2026 attributed GitHub PRs: v6 legacy at 0.20 flags 0.5% of human blocks and 3.1% of human pages; engine2 at 0.25 flags 0.6% and 3.3%, and catches 25.5% of AI docs. minAiDoc is a floor against empty rule sets, set below that figure because PR text (near 0% recall) now counts in the average. Live v4 fails this gate.",
   "minHumanDocs": 200,
   "minAiDocs": 100,
   "engines": {
     "legacy": { "threshold": 0.2, "maxFpBlock": 0.01, "maxFpDoc": 0.05 },
-    "engine2": { "threshold": 0.25, "maxFpBlock": 0.01, "maxFpDoc": 0.05, "minAiDoc": 0.25 }
+    "engine2": { "threshold": 0.25, "maxFpBlock": 0.01, "maxFpDoc": 0.05, "minAiDoc": 0.2 }
   }
 }

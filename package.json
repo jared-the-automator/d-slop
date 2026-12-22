@@ -24,6 +24,8 @@
     "@types/react-dom": "^19.0.0",
     "@wxt-dev/module-react": "^1.0.0",
     "esbuild": "0.28.2",
+    "hyparquet": "1.35.3",
+    "hyparquet-compressors": "1.1.5",
     "jsdom": "^29.1.1",
     "playwright": "^1.59.1",
     "typescript": "^5.0.0",

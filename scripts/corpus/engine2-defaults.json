@@ -27,7 +27,8 @@
         "legacyPuffery": 0.6,
         "vagueAttribution": 0.3,
         "emojiBullet": 0.5,
-        "ruleOfThree": 0.3
+        "ruleOfThree": 0.3,
+        "labelOpener": 0.4
       }
     },
     "chatbot": {

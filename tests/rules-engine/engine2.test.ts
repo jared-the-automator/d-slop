@@ -42,6 +42,7 @@ describe('structure patterns', () => {
     ['rhetoricalReveal', 'We tried everything. The result? A faster build.'],
     ['noNoJust', 'No fluff, no filler, just results.'],
     ['emojiBullet', '🚀 Faster builds for every team'],
+    ['labelOpener', 'Key takeaway: Start with the smallest change that works.'],
   ])('detects %s', (name, text) => {
     expect(structureCounts(text)[name]).toBeGreaterThan(0);
   });
@@ -49,6 +50,11 @@ describe('structure patterns', () => {
   it('counts rule of three only from the second triad', () => {
     expect(structureCounts('We sell apples, pears, and plums.').ruleOfThree ?? 0).toBe(0);
     expect(structureCounts('It is fast, cheap, and simple. It is clean, quiet, and safe.').ruleOfThree).toBe(1);
+  });
+
+  it('ignores clock times and lowercase text after a colon', () => {
+    expect(structureCounts('At 3:45 the train left the station.').labelOpener ?? 0).toBe(0);
+    expect(structureCounts('Note: the shop is closed on Mondays.').labelOpener ?? 0).toBe(0);
   });
 
   it('leaves plain human prose alone', () => {

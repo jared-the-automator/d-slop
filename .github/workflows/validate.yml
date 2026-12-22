@@ -31,11 +31,22 @@ jobs:
       - name: Restore human eval corpus
         uses: actions/cache@v4
         with:
-          path: .corpus/human.jsonl
-          key: human-corpus-${{ hashFiles('config/eval-human-sources.json', 'scripts/corpus/blocks.mjs') }}
+          path: |
+            .corpus/human.jsonl
+            .corpus/human-c4.jsonl
+            .corpus/c4
+            .corpus/arena-*.parquet
+            .corpus/ai
+          key: eval-corpus-${{ hashFiles('config/eval-human-sources.json', 'config/eval-github-ai.json', 'scripts/corpus/*.mjs') }}
 
-      - name: Fetch human eval corpus
-        run: node scripts/corpus/fetch-human.mjs --min-docs 400
+      - name: Fetch eval corpus
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/corpus/fetch-human.mjs --min-docs 400
+          node scripts/corpus/fetch-c4.mjs
+          node --max-old-space-size=8192 scripts/corpus/fetch-arena.mjs
+          node scripts/corpus/fetch-github-ai.mjs
 
       - name: Run validation
         env:

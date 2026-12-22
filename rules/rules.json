@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "threshold": 0.2,
   "signals": {
     "phraseMatch": {
@@ -11,7 +11,6 @@
         "tapestry of",
         "as an ai language model",
         "i cannot and will not",
-        "it's important to note",
         "it is important to note",
         "it's important to understand",
         "dive deep",
@@ -29,14 +28,11 @@
         "underscore the importance",
         "paramount",
         "holistic approach",
-        "key takeaway",
         "key takeaways",
         "ever-evolving",
         "in today's fast-paced",
-        "the fact of the matter",
         "rest assured",
         "it goes without saying",
-        "needless to say",
         "without further ado",
         "as we wrap up",
         "looking ahead",
@@ -44,8 +40,6 @@
         "best practices",
         "plays a crucial role",
         "play a crucial role",
-        "moving forward",
-        "in this article",
         "in this guide"
       ]
     },
@@ -90,12 +84,7 @@
         "terms": [
           {
             "term": "stands as",
-            "weight": 0.29,
-            "era": "words-to-watch"
-          },
-          {
-            "term": "serves as",
-            "weight": 0.54,
+            "weight": 0.21,
             "era": "words-to-watch"
           },
           {
@@ -105,12 +94,12 @@
           },
           {
             "term": "is a reminder",
-            "weight": 0.79,
+            "weight": 0.31,
             "era": "words-to-watch"
           },
           {
             "term": "a crucial role",
-            "weight": 0.54,
+            "weight": 0.31,
             "era": "words-to-watch"
           },
           {
@@ -130,7 +119,7 @@
           },
           {
             "term": "a vital role",
-            "weight": 0.54,
+            "weight": 0.46,
             "era": "words-to-watch"
           },
           {
@@ -140,7 +129,7 @@
           },
           {
             "term": "a significant role",
-            "weight": 0.25,
+            "weight": 0.46,
             "era": "words-to-watch"
           },
           {
@@ -175,7 +164,7 @@
           },
           {
             "term": "reflects broader",
-            "weight": 0.54,
+            "weight": 0.25,
             "era": "words-to-watch"
           },
           {
@@ -194,18 +183,13 @@
             "era": "words-to-watch"
           },
           {
-            "term": "contributing to the",
-            "weight": 0.25,
-            "era": "words-to-watch"
-          },
-          {
             "term": "marking the",
             "weight": 0.25,
             "era": "words-to-watch"
           },
           {
             "term": "shaping the",
-            "weight": 0.25,
+            "weight": 0.31,
             "era": "words-to-watch"
           },
           {
@@ -270,12 +254,7 @@
           },
           {
             "term": "cited in",
-            "weight": 0.79,
-            "era": "words-to-watch"
-          },
-          {
-            "term": "featured in",
-            "weight": 0.29,
+            "weight": 0.46,
             "era": "words-to-watch"
           },
           {
@@ -295,11 +274,16 @@
           },
           {
             "term": "align with",
-            "weight": 0.54,
+            "weight": 1,
             "era": "Mid-2024 to mid-2025"
           },
           {
             "term": "resonate with",
+            "weight": 0.31,
+            "era": "words-to-watch"
+          },
+          {
+            "term": "associated with",
             "weight": 0.25,
             "era": "words-to-watch"
           },
@@ -349,18 +333,8 @@
             "era": "words-to-watch"
           },
           {
-            "term": "boasts",
-            "weight": 0.25,
-            "era": "2023 to mid-2024"
-          },
-          {
-            "term": "bolstered",
-            "weight": 0.25,
-            "era": "Mid-2024 to mid-2025"
-          },
-          {
             "term": "crucial",
-            "weight": 0.87,
+            "weight": 0.94,
             "era": "Mid-2024 to mid-2025"
           },
           {
@@ -375,27 +349,37 @@
           },
           {
             "term": "emphasizing",
-            "weight": 0.25,
+            "weight": 0.76,
             "era": "Mid-2025 to mid-2026"
           },
           {
             "term": "enduring",
-            "weight": 0.44,
+            "weight": 0.35,
+            "era": "Mid-2024 to mid-2025"
+          },
+          {
+            "term": "enhance",
+            "weight": 0.58,
+            "era": "Mid-2025 to mid-2026"
+          },
+          {
+            "term": "fostering",
+            "weight": 0.21,
             "era": "Mid-2024 to mid-2025"
           },
           {
             "term": "highlight",
-            "weight": 0.29,
+            "weight": 0.21,
             "era": "words-to-watch"
           },
           {
             "term": "interplay",
-            "weight": 0.25,
+            "weight": 0.81,
             "era": "2023 to mid-2024"
           },
           {
             "term": "intricate",
-            "weight": 0.54,
+            "weight": 0.64,
             "era": "2023 to mid-2024"
           },
           {
@@ -405,13 +389,8 @@
           },
           {
             "term": "landscape",
-            "weight": 0.29,
+            "weight": 0.53,
             "era": "2023 to mid-2024"
-          },
-          {
-            "term": "meticulous",
-            "weight": 0.25,
-            "era": "words-to-watch"
           },
           {
             "term": "meticulously",
@@ -420,22 +399,37 @@
           },
           {
             "term": "pivotal",
-            "weight": 0.25,
+            "weight": 0.39,
             "era": "Mid-2024 to mid-2025"
           },
           {
+            "term": "robust",
+            "weight": 0.73,
+            "era": "words-to-watch"
+          },
+          {
             "term": "tapestry",
-            "weight": 0.25,
+            "weight": 0.64,
+            "era": "2023 to mid-2024"
+          },
+          {
+            "term": "testament",
+            "weight": 0.17,
             "era": "2023 to mid-2024"
           },
           {
             "term": "underscore",
-            "weight": 0.25,
+            "weight": 0.31,
             "era": "Mid-2024 to mid-2025"
           },
           {
+            "term": "valuable",
+            "weight": 0.17,
+            "era": "2023 to mid-2024"
+          },
+          {
             "term": "vibrant",
-            "weight": 0.25,
+            "weight": 0.28,
             "era": "Mid-2024 to mid-2025"
           },
           {
@@ -445,12 +439,12 @@
           },
           {
             "term": "of course!",
-            "weight": 0.25,
+            "weight": 0.31,
             "era": "words-to-watch"
           },
           {
             "term": "certainly!",
-            "weight": 0.25,
+            "weight": 0.76,
             "era": "words-to-watch"
           },
           {
@@ -460,17 +454,12 @@
           },
           {
             "term": "let me know",
-            "weight": 0.79,
+            "weight": 0.24,
             "era": "words-to-watch"
           },
           {
             "term": "more detailed breakdown",
             "weight": 0.25,
-            "era": "words-to-watch"
-          },
-          {
-            "term": "here is a",
-            "weight": 0.54,
             "era": "words-to-watch"
           },
           {
@@ -514,18 +503,33 @@
             "era": "words-to-watch"
           },
           {
+            "term": "rich",
+            "weight": 0.26,
+            "era": "words-to-watch"
+          },
+          {
             "term": "profound",
-            "weight": 0.29,
+            "weight": 0.43,
+            "era": "words-to-watch"
+          },
+          {
+            "term": "enhancing",
+            "weight": 0.31,
             "era": "words-to-watch"
           },
           {
             "term": "showcasing",
-            "weight": 0.25,
+            "weight": 0.39,
             "era": "Mid-2025 to mid-2026"
           },
           {
             "term": "natural beauty",
-            "weight": 0.25,
+            "weight": 0.31,
+            "era": "words-to-watch"
+          },
+          {
+            "term": "groundbreaking",
+            "weight": 0.17,
             "era": "words-to-watch"
           },
           {
@@ -535,18 +539,23 @@
           },
           {
             "term": "in summary",
-            "weight": 0.25,
+            "weight": 1,
             "era": "words-to-watch"
           },
           {
-            "term": "highlighting",
-            "weight": 0.29,
-            "era": "Mid-2025 to mid-2026"
+            "term": "overall",
+            "weight": 0.19,
+            "era": "words-to-watch"
           },
           {
-            "term": "clearer",
-            "weight": 0.4,
-            "era": "Mid-2026 and on"
+            "term": "key",
+            "weight": 0.32,
+            "era": "2023 to mid-2024"
+          },
+          {
+            "term": "highlighting",
+            "weight": 0.51,
+            "era": "Mid-2025 to mid-2026"
           },
           {
             "term": "dependable",
@@ -560,12 +569,12 @@
           },
           {
             "term": "matters",
-            "weight": 0.84,
+            "weight": 0.22,
             "era": "Mid-2026 and on"
           },
           {
             "term": "multifaceted",
-            "weight": 0.13,
+            "weight": 0.32,
             "era": "Mid-2026 and on"
           },
           {
@@ -574,88 +583,33 @@
             "era": "Mid-2026 and on"
           },
           {
-            "term": "steady",
-            "weight": 0.1,
+            "term": "prioritize",
+            "weight": 0.17,
             "era": "Mid-2026 and on"
           },
           {
-            "term": "feels",
-            "weight": 0.99,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "broader",
-            "weight": 0.82,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "quiet",
-            "weight": 0.74,
-            "era": "2026 open models (eval corpus)"
+            "term": "universally",
+            "weight": 0.3,
+            "era": "Mid-2026 and on"
           },
           {
             "term": "clarity",
-            "weight": 1,
+            "weight": 0.7,
             "era": "2026 open models (eval corpus)"
           },
           {
             "term": "moments",
-            "weight": 1,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "roughly",
-            "weight": 0.84,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "honest",
-            "weight": 0.69,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "honestly",
-            "weight": 0.62,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "curiosity",
-            "weight": 0.74,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "merely",
-            "weight": 0.65,
+            "weight": 0.64,
             "era": "2026 open models (eval corpus)"
           },
           {
             "term": "willingness",
-            "weight": 0.99,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "uncomfortable",
-            "weight": 0.9,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "deeper",
-            "weight": 0.83,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "reflects",
-            "weight": 0.74,
+            "weight": 0.85,
             "era": "2026 open models (eval corpus)"
           },
           {
             "term": "truth",
-            "weight": 0.59,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "absence",
-            "weight": 0.59,
+            "weight": 0.7,
             "era": "2026 open models (eval corpus)"
           },
           {
@@ -665,12 +619,12 @@
           },
           {
             "term": "not merely",
-            "weight": 1,
+            "weight": 0.91,
             "era": "2026 open models (eval corpus)"
           },
           {
             "term": "honest about",
-            "weight": 1,
+            "weight": 0.76,
             "era": "2026 open models (eval corpus)"
           },
           {
@@ -680,42 +634,162 @@
           },
           {
             "term": "can feel",
-            "weight": 1,
+            "weight": 0.85,
             "era": "2026 open models (eval corpus)"
           },
           {
             "term": "but because",
+            "weight": 0.85,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "isn't about",
+            "weight": 0.76,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "can lead to",
             "weight": 1,
             "era": "2026 open models (eval corpus)"
           },
           {
-            "term": "not because",
-            "weight": 0.69,
+            "term": "crucial for",
+            "weight": 1,
             "era": "2026 open models (eval corpus)"
           },
           {
-            "term": "the opposite",
-            "weight": 0.94,
+            "term": "is crucial",
+            "weight": 0.91,
             "era": "2026 open models (eval corpus)"
           },
           {
-            "term": "happens when",
-            "weight": 0.94,
-            "era": "2026 open models (eval corpus)"
-          },
-          {
-            "term": "a sense of",
+            "term": "a breakdown of",
             "weight": 0.99,
             "era": "2026 open models (eval corpus)"
           },
           {
-            "term": "can become",
-            "weight": 0.94,
+            "term": "here's a breakdown",
+            "weight": 0.93,
             "era": "2026 open models (eval corpus)"
           },
           {
-            "term": "went wrong",
+            "term": "let's break down",
+            "weight": 0.85,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "i can help",
             "weight": 0.99,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "while maintaining",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "real-world",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "actionable",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "high-quality",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "considerations",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "a fundamental",
+            "weight": 0.96,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "no single",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "there isn't a",
+            "weight": 0.81,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "depends heavily on",
+            "weight": 0.71,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "this creates a",
+            "weight": 0.93,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "think of it like",
+            "weight": 0.81,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "rather than just",
+            "weight": 0.83,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "is not just",
+            "weight": 0.93,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "refine",
+            "weight": 0.99,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "precise",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "nuanced",
+            "weight": 0.81,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "you might be",
+            "weight": 0.93,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "based on your",
+            "weight": 0.85,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "if you'd like",
+            "weight": 0.71,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "and potentially",
+            "weight": 0.97,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "systemic",
+            "weight": 1,
+            "era": "2026 open models (eval corpus)"
+          },
+          {
+            "term": "sustained",
+            "weight": 1,
             "era": "2026 open models (eval corpus)"
           }
         ]
@@ -739,7 +813,8 @@
           "legacyPuffery": 0.6,
           "vagueAttribution": 0.3,
           "emojiBullet": 0.5,
-          "ruleOfThree": 0.3
+          "ruleOfThree": 0.3,
+          "labelOpener": 0.4
         }
       },
       "chatbot": {

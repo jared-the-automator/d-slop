@@ -2,7 +2,7 @@
 // calibration half of the eval corpus. Prints the evidence for every change.
 //
 // Usage: node scripts/corpus/calibrate.mjs --base <live rules.json> --phrases <rules.json with the phrase list>
-//          --out <rules.json> [--guide terms.json] [--modern config/modern-terms.json]
+//          --out <rules.json> [--guide terms.json] [--modern config/modern-terms.json] [--split calib|calib-a]
 import { readFileSync, writeFileSync } from 'fs';
 import { loadCorpus } from './load.mjs';
 import { buildIndex, stats, weightFromRatio } from '../lib/term-stats.mjs';
@@ -13,7 +13,7 @@ const base = JSON.parse(readFileSync(arg('base', 'rules/rules.json'), 'utf8'));
 const phraseSource = arg('phrases') ? JSON.parse(readFileSync(arg('phrases'), 'utf8')) : base;
 const modern = JSON.parse(readFileSync(arg('modern', 'config/modern-terms.json'), 'utf8')).terms;
 const guide = arg('guide') ? JSON.parse(readFileSync(arg('guide'), 'utf8')) : await fetchGuideTerms();
-const index = buildIndex(loadCorpus({ split: 'calib' }));
+const index = buildIndex(loadCorpus({ split: arg('split', 'calib') }));
 console.log(`calib: ${index.human.length} human blocks, ${index.ai.length} AI blocks`);
 const fmt = s => `${s.phrase.padEnd(34)} ai ${String(s.aiBlocks).padStart(3)} (${s.aiModels}m)  human ${String(s.humanBlocks).padStart(3)}  ratio ${s.ratio.toFixed(1)}`;
 
