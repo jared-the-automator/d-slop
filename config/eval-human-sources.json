@@ -1,0 +1,2172 @@
+{
+  "generated": "2026-12-22T06:37:20.408Z",
+  "cutoff": "2022-01-01",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Marketing",
+      "oldid": 1025874455,
+      "date": "2021-05-30T02:39:30Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Content marketing",
+      "oldid": 1014309628,
+      "date": "2021-03-26T11:01:06Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Search engine optimization",
+      "oldid": 1024287882,
+      "date": "2021-05-21T07:00:35Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Email marketing",
+      "oldid": 1026122378,
+      "date": "2021-05-31T14:21:15Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Customer relationship management",
+      "oldid": 1026109939,
+      "date": "2021-05-31T12:33:18Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Social media marketing",
+      "oldid": 1023825825,
+      "date": "2021-05-18T15:25:52Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Digital marketing",
+      "oldid": 1024997630,
+      "date": "2021-05-25T04:38:05Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Advertising",
+      "oldid": 1021272396,
+      "date": "2021-05-03T20:23:57Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Brand management",
+      "oldid": 1025892416,
+      "date": "2021-05-30T05:47:41Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Slint",
+      "oldid": 1018266478,
+      "date": "2021-04-17T04:03:29Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Gertrude B. Elion",
+      "oldid": 1022009270,
+      "date": "2021-05-07T22:02:58Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Fiat 126",
+      "oldid": 1024172244,
+      "date": "2021-05-20T14:55:49Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Hex (board game)",
+      "oldid": 1022723060,
+      "date": "2021-05-12T03:27:04Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Johnstown flood of 1977",
+      "oldid": 982734708,
+      "date": "2020-10-10T00:32:25Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Lamoille, Nevada",
+      "oldid": 1014997192,
+      "date": "2021-03-30T03:57:55Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Sourdough",
+      "oldid": 1024954320,
+      "date": "2021-05-24T22:51:38Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Rust (programming language)",
+      "oldid": 1026140990,
+      "date": "2021-05-31T16:41:28Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Chess",
+      "oldid": 1025686052,
+      "date": "2021-05-28T23:34:14Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Gratuity",
+      "oldid": 1026049039,
+      "date": "2021-05-31T02:48:01Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Bike lane",
+      "oldid": 1020106887,
+      "date": "2021-04-27T05:55:19Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Microplastics",
+      "oldid": 1025821151,
+      "date": "2021-05-29T19:26:43Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Repatriation (cultural property)",
+      "oldid": 1024791235,
+      "date": "2021-05-24T03:15:56Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Minor League Baseball",
+      "oldid": 1024349418,
+      "date": "2021-05-21T15:42:12Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Half marathon",
+      "oldid": 1022568441,
+      "date": "2021-05-11T07:28:33Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Memory leak",
+      "oldid": 1023267989,
+      "date": "2021-05-15T12:33:04Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "SSH",
+      "oldid": 1021308326,
+      "date": "2021-05-04T00:37:56Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "PostgreSQL",
+      "oldid": 1024226967,
+      "date": "2021-05-20T21:33:16Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "WordPress",
+      "oldid": 1024684961,
+      "date": "2021-05-23T15:55:11Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Tap (valve)",
+      "oldid": 1023059967,
+      "date": "2021-05-14T03:31:38Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Customer retention",
+      "oldid": 1022300831,
+      "date": "2021-05-09T18:44:45Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Cloud computing",
+      "oldid": 1026080942,
+      "date": "2021-05-31T08:08:57Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Bakery",
+      "oldid": 1023012056,
+      "date": "2021-05-13T20:14:08Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Plumbing",
+      "oldid": 1025255798,
+      "date": "2021-05-26T15:50:52Z"
+    },
+    {
+      "type": "wikipedia",
+      "genre": "encyclopedia",
+      "title": "Winery",
+      "oldid": 1025692709,
+      "date": "2021-05-29T00:31:44Z"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing-guest-blogging-guidelines",
+      "ts": "20190626083337",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/10-of-the-best-ads-from-july",
+      "ts": "20190104120450",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/11-intelligent-examples-of-inbound-y-ads-in-the-real-world",
+      "ts": "20190922014935",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/15-ways-to-automate-your-ecommerce-business",
+      "ts": "20211001145015",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/2017-state-of-digital-marketing",
+      "ts": "20190510014454",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/3-steps-to-grow-a-successful-live-chat-program",
+      "ts": "20190919205036",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/30-day-blog-challenge-tip-28-sr",
+      "ts": "20210417014411",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/4-truths-healthcare-providers-need-to-know-about-content-marketing",
+      "ts": "20190717132319",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/5-key-digital-marketing-hires-every-publisher-needs-to-make",
+      "ts": "20201130010704",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/500-apps-of-summer",
+      "ts": "20200726151522",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/65-percent-say-no-false-content-conspiracy-theories-on-social",
+      "ts": "20201109031600",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/7-resolutions-your-schools-marketing-department-should-make",
+      "ts": "20190822203115",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/8-priorities-one-man-marketing-team",
+      "ts": "20200516225140",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/9-ways-to-make-industry-events-worthwhile",
+      "ts": "20191207095326",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/a-quick-guide-to-snapchat-for-nonprofits",
+      "ts": "20190721154129",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/above-the-fold",
+      "ts": "20190330061802",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/ad-blocking-stats",
+      "ts": "20190203024814",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/adding-removing-buyer-personas-in-marketing-strategy",
+      "ts": "20200417103847",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/advertising-examples",
+      "ts": "20190105053202",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/after-shark-tank-bid",
+      "ts": "20190921094252",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/agency-mistakes-lessons",
+      "ts": "20190916160759",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/ai-save-content-marketing",
+      "ts": "20190624215119",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/amazon-echo-google-home-distinctions",
+      "ts": "20190825105932",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/analytical-skills",
+      "ts": "20210916111210",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/anatomy-web-design",
+      "ts": "20190822141047",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/annoying-workplace-rules",
+      "ts": "20190817180923",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/apps-visual-content",
+      "ts": "20200623021403",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/are-you-there-journalists-its-me-pr",
+      "ts": "20211018014031",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/attention-marketing",
+      "ts": "20210209120051",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://blog.hubspot.com/marketing/augmented-reality-retail",
+      "ts": "20190512201150",
+      "want": 10,
+      "prefix": "blog.hubspot.com/marketing/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/10-advanced-seo-techniques-thatll-double-your-search-traffic/",
+      "ts": "20190330201810",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/10-tools-and-services-to-get-pr-for-your-startup/",
+      "ts": "20190718063619",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/11-fantastic-tools-and-strategies-to-recover-from-link-penalties/",
+      "ts": "20190919122244",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/14-content-marketing-tools-that-will-double-your-search-traffic/",
+      "ts": "20190406072951",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/20-ways-to-use-these-5-top-online-marketing-tools/",
+      "ts": "20190916040006",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/3-blogging-trends-get-jump-2018/amp/",
+      "ts": "20200113132102",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/4-paid-search-trends-thatll-help-you-plan-your-next-campaign/",
+      "ts": "20190723005322",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/5-content-marketing-based-growth-hacks-for-early-stage-startups/",
+      "ts": "20190719040943",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/5-scientifically-proven-techniques-to-attract-a-loyal-audience/amp/",
+      "ts": "20200220135754",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/500-google-plus-followers/",
+      "ts": "20190502123602",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/7-deadly-adwords-mistakes-thatll-make-you-broke-and-how-to-fix-them/",
+      "ts": "20190101144625",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/7-things-first-time-bloggers-can-do-to-create-industry-leading-content/amp/",
+      "ts": "20201020195948",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/8-ways-create-instagram-campaign-will-blow-brand/amp/",
+      "ts": "20190626204334",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/a-17-point-content-marketing-checklist-proven-to-boost-your-engagement/amp/",
+      "ts": "20191205223200",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/ab-testing-vs-multiple-variant/",
+      "ts": "20190909095008",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/adwords-agency/",
+      "ts": "20200904111337",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/align-email-marketing-to-buyers-journey/",
+      "ts": "20190722230653",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/analytics-agency/amp/",
+      "ts": "20201112235756",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/audiences-vs-keywords/",
+      "ts": "20190823003413",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/b2b-content-strategy/amp/",
+      "ts": "20200808170721",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/battle-tested-tips-how-to-use-instagram-to-generate-sales/amp/",
+      "ts": "20200517095701",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/beginners-guide-to-google-webmaster-tools/embed/",
+      "ts": "20190722222029",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/best-business-phone-systems/amp/",
+      "ts": "20201101061119",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://neilpatel.com/blog/best-dropshipping-companies/amp/",
+      "ts": "20201118131944",
+      "want": 8,
+      "prefix": "neilpatel.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/&lt;a%20href=%22http:/www.jumpshot.com%22&gt;http:/www.jumpshot.com&lt;/a&gt;",
+      "ts": "20190916124819",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/10-ways-ive-been-using-linkscape-to-help-our-seo-projects",
+      "ts": "20190720033108",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/19-seo-where-did-this-all-start",
+      "ts": "20190718212501",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/24-hours-without-privacy",
+      "ts": "20190610154648",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/4-graphics-to-help-illustrate-onpage-optimization",
+      "ts": "20190101232555",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/5-lessons-learned-from-100000-usability-studies",
+      "ts": "20190625144729",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/5-ways-to-turbocharge-user-generated-content-for-seo",
+      "ts": "20190720141658",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/7-empowering-mozcon-presentations",
+      "ts": "20190625143220",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/8-things-you-can-give-away-to-earn-links-mentions-whiteboard-friday",
+      "ts": "20190625151320",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/a-comprehensive-guide-to-facebook-ads-a-30-minute-crash-course-in-facebook-advertising-17132",
+      "ts": "20210416202255",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/a-natural-growth-profile",
+      "ts": "20190722202546",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/a-visit-to-googleplex-irvine",
+      "ts": "20190224000448",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/adt-keyword-ranking-case-study",
+      "ts": "20200505014434",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/all-the-neat-stuff-i-missed",
+      "ts": "20190718224641",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/an-introduction-to-google-tag-manager",
+      "ts": "20190720120855",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/announcing-localup-advanced",
+      "ts": "20190625142957",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/app-store-seo",
+      "ts": "20191126022959",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/ask-the-search-reporters-your-questions-and-get-straight-answers",
+      "ts": "20190718215505",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/basic-adobe-analytics-seo-dashboard",
+      "ts": "20210826153506",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/beyond-blog-posts-a-guide-to-innovative-content-types",
+      "ts": "20190823131628",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/blogger-outreach-for-your-clients",
+      "ts": "20190719013626",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/bringing-seo-to-small-business-in-scotland",
+      "ts": "20190222120736",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/building-links-with-great-content-natural-syndication-networks",
+      "ts": "20190430152654",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://moz.com/blog/canonical-url-tag-the-most-important-advancement-in-seo-practices-since-sitemaps",
+      "ts": "20190101232526",
+      "want": 8,
+      "prefix": "moz.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/10-emotional-moments-in-born-for-business-that-had-us-rooting-for-entrepreneurship",
+      "ts": "20210823204208",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/115931973-how-impact-mouthguards-grew-a-6-figure-business-by-giving-away-their-products",
+      "ts": "20190907230049",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/118398341-the-habits-and-routines-that-helped-grow-faucet-face-into-a-successful-business",
+      "ts": "20190824152651",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/122517253-most-common-shipping-problems%20",
+      "ts": "20210207183715",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/14681601-google-analytics-for-ecommerce-a-beginners-guide",
+      "ts": "20190212103725",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/16889288-8-steps-to-prepare-your-online-business-for-tax-time",
+      "ts": "20190325090243",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/197782985-niche-marketing-paper-business",
+      "ts": "20190325082007",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/215370057-running-a-small-town-business",
+      "ts": "20190325090430",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/4378162-4-serious-mistakes-business-owners-make-with-their-credit-card-processor",
+      "ts": "20190719183708",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/5930917-why-great-content-will-increase-ecommerce-sales",
+      "ts": "20190325090914",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/7-book-recommendations-from-tim-ferrisss-tools-of-titans",
+      "ts": "20190325081946",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/74180997-how-content-marketing-powered-2-million-in-sales-for-man-outfitters",
+      "ts": "20190824163447",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/8920983-6-psychological-triggers-that-win-sales-and-influence-customers",
+      "ts": "20190417085245",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/aqua-vault-patenting-a-product-idea",
+      "ts": "20190718154712",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/best-free-video-editing-software",
+      "ts": "20190825073027",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/bombtech-golf-personal-messages",
+      "ts": "20190715181839",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/bushbalm-team-and-culture",
+      "ts": "20211216163043",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/carbon-offsets",
+      "ts": "20200514203806",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/contributor-guidelines",
+      "ts": "20190522072923",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/cyber-monday-guide",
+      "ts": "20190716085000",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/ecommerce-analytics",
+      "ts": "20190325090034",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/encircled-operations",
+      "ts": "20211201223013",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/fight-for-independents",
+      "ts": "20210218160826",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "marketing",
+      "url": "https://www.shopify.com/blog/fun-cakes-rentals",
+      "ts": "20190718182453",
+      "want": 8,
+      "prefix": "www.shopify.com/blog/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article%0A/music-hong-kong-robotics-asia-pacific-3e9cf6949ad3cd8c5884e63b6630b774",
+      "ts": "20210403192803",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-0294420296d55dc601e049900f9f673d",
+      "ts": "20210613153904",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-058c5785749945c6990d650c3bfe7c9a",
+      "ts": "20210506075309",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-087a54c4a3ed4542aa29cf27ed9a6c73",
+      "ts": "20210622061023",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-0bd22f8287f94795b6b8f04cd052e79a",
+      "ts": "20210618071632",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-0f123961b9f14fa3b45841c3d6c5b9ac",
+      "ts": "20210517130514",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-128d80a6a657e791b9be811074d63f56",
+      "ts": "20210509205649",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-16508128b500ae2202316048023802e2",
+      "ts": "20210507112258",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-192ec7586dd54f1d92ba04b9b2fb06b7",
+      "ts": "20210506082438",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-1c865f131be84f8ea404367279062b40",
+      "ts": "20210510192220",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-208fad3fc934fb539ec875f1ba9f0575",
+      "ts": "20210512155119",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-23cc0f1764a308f677aafb444cd1a492",
+      "ts": "20210509082509",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-27ae6ce73d6f4f15868b0e42f9be0a17",
+      "ts": "20210514145859",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-2abe368dabf4e24051a4a28740456eb5",
+      "ts": "20210506044310",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-2e12cfbb2b224eb6b007432a6aec9e84",
+      "ts": "20210624113646",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-31900295515ab34492dd28b34323be64",
+      "ts": "20211126123407",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-352cc5fc4be387b021b9e94f8d51db0e",
+      "ts": "20210518204129",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-3847c400907016338e2e3796df75e159",
+      "ts": "20210507084843",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-3b93b6ad2d648c44824132618bbe1860",
+      "ts": "20210509205916",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-3f2b9fcb0310033131a927d99b4fbe29",
+      "ts": "20210506195336",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-426a13c695fe45338606b453494940e3",
+      "ts": "20210515232508",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-4607f353dc7ac709bf7276a3764b5b71",
+      "ts": "20210513171418",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-495a271723ee478e82de134ec76a8a24",
+      "ts": "20210507012619",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-4c840e90427742a786d68fe3965cf05b",
+      "ts": "20210616075652",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-4fba8932532570c469a0432df9dbcde9",
+      "ts": "20210514092026",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-5311563575274a73bbb913e45080b442",
+      "ts": "20210514020303",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-56569c7cf8934cb885d0cba0babf742f",
+      "ts": "20210517051210",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-5a1cd67d1afce15357738bd2e58f50b7",
+      "ts": "20210510232136",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-5d7ab3223efd457d880c6c633446008a",
+      "ts": "20210510081415",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-606f3545cc504419b757c84e9b9d4ad0",
+      "ts": "20210506115005",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-63e64008e23340e0a70e5001caeb1f68",
+      "ts": "20210620194235",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-6730e98e57a545cf892c72c38d36560d",
+      "ts": "20210622173648",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-69ed292e29ef9056dc99904b64b6ab6f",
+      "ts": "20210510090341",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-6d7205384ec4ad7f1373475ecbb76651",
+      "ts": "20210505225155",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-706060cd64e1be5064693e8648b4c5e6",
+      "ts": "20210514210741",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "news",
+      "url": "https://apnews.com/article/-7339784c1c9b438c8a5f33f438e4fb62",
+      "ts": "20210518185649",
+      "want": 12,
+      "prefix": "apnews.com/article/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/01/",
+      "ts": "20190130054937",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/01/15/kernel-of-doubt-testing-math-preference-vs-corn-eating-style/",
+      "ts": "20190116093146",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/02/06/open-thread-120-75/",
+      "ts": "20190206204833",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/02/25/wage-stagnation-much-more-than-you-wanted-to-know/",
+      "ts": "20190226065550",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/03/13/open-thread-123-25/",
+      "ts": "20190313235201",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/04/03/classified-thread-7/",
+      "ts": "20190404224031",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/04/30/buspirone-shortage-in-healthcaristan-ssr/",
+      "ts": "20190501070303",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/05/19/ot128-opentos-thread/embed/",
+      "ts": "20210220091516",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/06/09/open-thread-129-5/",
+      "ts": "20190610033335",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/07/01/ot131-open-pride/",
+      "ts": "20190701180017",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/07/18/know-your-gabapentinoids/",
+      "ts": "20190718195941",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/08/11/ot134-open-zed/",
+      "ts": "20190812015628",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/09/04/list-of-passages-i-highlighted-in-my-copy-of-ages-of-discord/",
+      "ts": "20190905063514",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/09/20/nyc-meetup-this-saturday/",
+      "ts": "20190921010724",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/10/03/fairbanks-meetup-this-sunday/embed/",
+      "ts": "20210222052855",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/10/24/highlights-from-the-comments-on-pnse/",
+      "ts": "20191025184711",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/11/18/more-intuition-building-on-non-empirical-science-three-stories/",
+      "ts": "20191119064830",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "wayback",
+      "genre": "essay",
+      "url": "https://slatestarcodex.com/2019/12/11/acc-is-eating-meat-a-net-harm/",
+      "ts": "20191212124905",
+      "want": 6,
+      "prefix": "slatestarcodex.com/2019/"
+    },
+    {
+      "type": "hn",
+      "genre": "forum",
+      "ids": [
+        29753871,
+        29753870,
+        29753869,
+        29753868,
+        29753866,
+        29753862,
+        29753860,
+        29753858,
+        29753853,
+        29753848,
+        29753845,
+        29753838,
+        29753832,
+        29753829,
+        29753827,
+        29753826,
+        29753819,
+        29753815,
+        29753813,
+        29753810,
+        29753806,
+        29753800,
+        29753799,
+        29753798,
+        29753797,
+        29753796,
+        29753791,
+        29753789,
+        29753788,
+        29753787,
+        29753781,
+        29753778,
+        29753773,
+        29753769,
+        29753768,
+        29753763,
+        29753757,
+        29753749,
+        29753748,
+        29753739,
+        29753734,
+        29753728,
+        29753727,
+        29753726,
+        29753722,
+        29753718,
+        29753716,
+        29753706,
+        29753697,
+        29753696,
+        29753689,
+        29753676,
+        29753675,
+        29753674,
+        29753672,
+        29753667,
+        29753663,
+        29753658,
+        29753653,
+        29753651,
+        29753643,
+        29753641,
+        29753637,
+        29753629,
+        29753627,
+        29753621,
+        29753619,
+        29753616,
+        29753608,
+        29753607,
+        29753602,
+        29753600,
+        29753588,
+        29753586,
+        29753580,
+        29753569,
+        29753568,
+        29753560,
+        29753558,
+        29753556,
+        29753555,
+        29753545,
+        29753543,
+        29753535,
+        29753525,
+        29753524,
+        29753522,
+        29753519,
+        29753517,
+        29753514,
+        29753509,
+        29753508,
+        29753500,
+        29753499,
+        29753495,
+        29753491,
+        29753482,
+        29753479,
+        29753473,
+        29753472,
+        29753467,
+        29753462,
+        29753460,
+        29753457,
+        29753456,
+        29753454,
+        29753453,
+        29753450,
+        29753444,
+        29753441,
+        29753440,
+        29753437,
+        29753434,
+        29753428,
+        29753425,
+        29753423,
+        29753421,
+        29753419,
+        29753406,
+        29753401,
+        29753398,
+        29753395,
+        29753384,
+        29753383,
+        29753376,
+        29753367,
+        29753365,
+        29753347,
+        29753346,
+        29753340,
+        29753339,
+        29753337,
+        29753335,
+        29753333,
+        29753330,
+        29753323,
+        29753321,
+        29753317,
+        29753312,
+        29753309,
+        29753306,
+        29753304,
+        29753297,
+        29753293,
+        29753292,
+        29753289,
+        29753285,
+        29753279,
+        29753275,
+        29753266,
+        29753265,
+        29753261,
+        29753259,
+        29753256,
+        29753248,
+        29753244,
+        29753243,
+        29753241,
+        29753223,
+        29753220,
+        29753219,
+        29753208,
+        29753199,
+        29753194,
+        29753191,
+        29753187,
+        29753184,
+        29753182,
+        29753179,
+        29753178,
+        29753176,
+        29753175,
+        29753174,
+        29753173,
+        29753170,
+        29753166,
+        29753164,
+        29753163,
+        29753158,
+        29753154,
+        29753153,
+        29753152,
+        29753147,
+        29753144,
+        29753143,
+        29753142,
+        29753140,
+        29753135,
+        29753127,
+        29753121,
+        29753116,
+        29753114,
+        29753111,
+        29753108,
+        29753106,
+        29753105,
+        29753104,
+        29753103,
+        29753100,
+        29753099
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "howto",
+      "site": "superuser",
+      "ids": [
+        1158050,
+        1467321,
+        1347725,
+        1296046,
+        1087720,
+        1280916,
+        1034233,
+        1251011,
+        1345309,
+        1382791,
+        1407888,
+        1572156,
+        1088698,
+        1086229,
+        1225139,
+        1045060,
+        1261563,
+        1048753,
+        1087670,
+        1142813,
+        1325223,
+        1940260,
+        1123928,
+        1066264,
+        1245750
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "howto",
+      "site": "diy",
+      "ids": [
+        101068,
+        128449,
+        128774,
+        184022,
+        174646,
+        126698,
+        100512,
+        227152,
+        138368,
+        100280,
+        96916,
+        100534,
+        209300,
+        236120,
+        110152,
+        90405,
+        138373,
+        177713,
+        177748,
+        181702,
+        132941,
+        228679,
+        130476,
+        166743,
+        178703
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "howto",
+      "site": "cooking",
+      "ids": [
+        84325,
+        79675,
+        81043,
+        92571,
+        68042,
+        93266,
+        99544,
+        87746,
+        81146,
+        76006,
+        90658,
+        84483,
+        95438,
+        81376,
+        103504,
+        81527,
+        75179,
+        81038,
+        118184,
+        117393,
+        77943,
+        85637,
+        116132,
+        117186,
+        78253
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "forum",
+      "site": "workplace",
+      "ids": [
+        119651,
+        79459,
+        124717,
+        129100,
+        145712,
+        119817,
+        127449,
+        99789,
+        93717,
+        130331,
+        138988,
+        127418,
+        82857,
+        129611,
+        145560,
+        125719,
+        120923,
+        126566,
+        129588,
+        134301,
+        89611,
+        128820,
+        80550,
+        90712,
+        129372
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "howto",
+      "site": "travel",
+      "ids": [
+        98374,
+        149371,
+        96462,
+        127185,
+        99258,
+        117232,
+        66105,
+        69056,
+        131631,
+        69054,
+        104277,
+        127163,
+        69057,
+        101325,
+        61538,
+        147022,
+        104307,
+        66848,
+        153607,
+        66453,
+        98368,
+        117234,
+        85836,
+        111625,
+        118718
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "forum",
+      "site": "money",
+      "ids": [
+        99105,
+        76729,
+        99107,
+        97275,
+        97572,
+        94678,
+        131597,
+        94674,
+        99244,
+        100040,
+        99111,
+        68111,
+        90619,
+        67942,
+        101328,
+        96578,
+        89250,
+        95601,
+        102927,
+        98581,
+        99237,
+        105212,
+        69182,
+        98253,
+        86017
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "howto",
+      "site": "pets",
+      "ids": [
+        21577,
+        21576,
+        18823,
+        21977,
+        21578,
+        28924,
+        29907,
+        23837,
+        31679,
+        23225,
+        20941,
+        26918,
+        29902,
+        18212,
+        19659,
+        29526,
+        26280,
+        29034,
+        20801,
+        31683,
+        26494,
+        27488,
+        19006,
+        25437,
+        20535
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "howto",
+      "site": "bicycles",
+      "ids": [
+        51225,
+        57915,
+        58117,
+        43427,
+        50552,
+        56650,
+        58127,
+        43185,
+        41773,
+        74373,
+        57084,
+        57096,
+        44210,
+        50710,
+        71572,
+        81825,
+        54931,
+        52366,
+        59065,
+        36406,
+        41293,
+        50554,
+        43699,
+        76702,
+        63155
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "forum",
+      "site": "law",
+      "ids": [
+        36261,
+        33600,
+        30586,
+        47459,
+        33214,
+        48443,
+        37493,
+        16793,
+        49156,
+        63854,
+        31511,
+        33216,
+        41271,
+        43441,
+        60976,
+        48575,
+        42985,
+        33593,
+        36547,
+        48887,
+        29591,
+        50535,
+        74784,
+        29071,
+        30112
+      ]
+    },
+    {
+      "type": "stackexchange",
+      "genre": "forum",
+      "site": "parenting",
+      "ids": [
+        30328,
+        32424,
+        30330,
+        34193,
+        33082,
+        29213,
+        27681,
+        27478,
+        34989,
+        31916,
+        29325,
+        31451,
+        30020,
+        33420,
+        34834,
+        30908,
+        31773,
+        29675,
+        35219,
+        30049,
+        31528,
+        30473,
+        27632,
+        31512,
+        30627
+      ]
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Magnitogorsk apartment building collapses after explosion, dozens dead",
+      "oldid": 4582443,
+      "date": "2020-09-06T13:28:48Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Fire kills nine, injures dozens in Chittagong, Bangladesh slum",
+      "oldid": 4473270,
+      "date": "2019-03-29T16:56:16Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Governor of US state of Alabama signs state anti-abortion measure",
+      "oldid": 4489206,
+      "date": "2019-07-10T19:44:03Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Puerto Rico's governor Rosselló resigns, new governor sworn in",
+      "oldid": 4629216,
+      "date": "2021-07-21T08:52:14Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Dozens dead in California boat fire",
+      "oldid": 4512390,
+      "date": "2019-09-13T23:03:51Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Arrests made in theft of gold toilet in England",
+      "oldid": 4516502,
+      "date": "2019-09-27T16:47:17Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "United States doctor sentenced to 40 years for opioid prescriptions",
+      "oldid": 4521657,
+      "date": "2019-10-12T21:10:11Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "US Representative Elijah Cummings dies at age 68",
+      "oldid": 4527468,
+      "date": "2019-11-07T07:01:56Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "O’Rourke ends US presidential bid",
+      "oldid": 4559276,
+      "date": "2020-04-15T12:50:18Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Ukrainian president rejects prime minister's resignation over leaked audio recording",
+      "oldid": 4547856,
+      "date": "2020-02-22T23:23:00Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Argentine president Fernández to send bill legalising abortion to National Congress within 10 days",
+      "oldid": 4552568,
+      "date": "2020-03-16T01:38:02Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Power firm helicopter strikes cables, crashes near Fairfield, California",
+      "oldid": 4572061,
+      "date": "2020-06-28T01:17:10Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Caloundra defeat Maroochydore in third round of 2020 Sunshine Coast Rugby Union season",
+      "oldid": 4585984,
+      "date": "2020-09-30T21:50:11Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Gregory Kurtzer discusses plans for Rocky Linux with Wikinews as Red Hat announces moving focus away from CentOS",
+      "oldid": 4602939,
+      "date": "2021-01-29T04:21:17Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Uruguayan Language Academy rejects FA sanction against Edinson Cavani as 'poverty of cultural and linguistic knowledge'",
+      "oldid": 4626418,
+      "date": "2021-07-07T03:53:15Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "East Gippsland, Australia shire council passes motion against nuclear weapons",
+      "oldid": 4642206,
+      "date": "2021-09-05T21:50:02Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Kim Yo Jong criticizes US-South Korean military drills",
+      "oldid": 4645707,
+      "date": "2021-10-06T04:31:24Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "India records 14 millionth case of COVID-19 amid new surge in infections",
+      "oldid": 4618783,
+      "date": "2021-05-06T17:52:58Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Fifteen killed in Mogadishu, Somalia suicide bombing",
+      "oldid": 4627018,
+      "date": "2021-07-10T07:22:45Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "130 countries at OECD summit agree to back global corporate tax rate",
+      "oldid": 4629118,
+      "date": "2021-07-21T06:21:08Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Latrobe City, Australia records first COVID-19 case since January 12 with new Traralgon case",
+      "oldid": 4645582,
+      "date": "2021-10-05T15:14:55Z"
+    },
+    {
+      "type": "wikinews",
+      "genre": "news",
+      "title": "Write-in candidate leads in Buffalo, New York mayor election",
+      "oldid": 4649027,
+      "date": "2021-11-05T08:19:53Z"
+    }
+  ]
+}

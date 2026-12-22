@@ -1,4 +1,5 @@
 import { parse } from 'node-html-parser';
+import { removeHidden } from '../corpus/blocks.mjs';
 
 // Matches straight double quotes (U+0022) and curly double quotes (U+201C/U+201D).
 // Single quotes are intentionally excluded — curly apostrophes (U+2019) are identical
@@ -6,7 +7,8 @@ import { parse } from 'node-html-parser';
 const QUOTE_PATTERN = /["“”]([^"“”\n]{5,60})["“”]/g;
 
 export function extractPhrasesFromHtml(html) {
-  const root = parse(html);
+  // Hidden text is a scraper trap on some pages (Wikipedia's guide hides a decoy section).
+  const root = removeHidden(parse(html));
 
   for (const el of root.querySelectorAll('nav, header, footer, script, style, aside')) {
     el.remove();

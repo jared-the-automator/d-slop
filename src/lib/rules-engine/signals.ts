@@ -17,12 +17,12 @@ export function conclusionMarkerScore(text: string, markers: readonly string[]):
   return markers.some(m => lower.includes(m.toLowerCase())) ? 1 : 0;
 }
 
-export function sentenceUniformityScore(text: string, uniformityThreshold: number): number {
+export function sentenceUniformityScore(text: string, uniformityThreshold: number, minSentences = 3): number {
   const sentences = text
     .split(/[.!?]+/)
     .map(s => s.trim().split(/\s+/).filter(w => w.length > 0).length)
     .filter(len => len > 0);
-  if (sentences.length < 3) return 0;
+  if (sentences.length < minSentences) return 0;
   const mean = sentences.reduce((a, b) => a + b, 0) / sentences.length;
   if (mean === 0) return 0;
   const cv = stdDev(sentences) / mean;
