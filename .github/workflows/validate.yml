@@ -1,9 +1,10 @@
 name: Validate Phrase Candidates
 
+# Runs after every discovery run (called from discover.yml) or by hand.
+# A push made with GITHUB_TOKEN never triggers another workflow, so this
+# workflow has no push trigger: discover.yml calls it directly.
 on:
-  push:
-    paths:
-      - 'candidates/**.json'
+  workflow_call:
   workflow_dispatch:
 
 jobs:
@@ -13,7 +14,11 @@ jobs:
       contents: write
 
     steps:
+      # Check out the branch head, which includes the candidates file that
+      # the discovery job pushed after this run was triggered.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
@@ -23,32 +28,53 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Fetch current rules from KV
-        env:
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
-        run: |
-          mkdir -p rules
-          curl -sf \
-            "https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/storage/kv/namespaces/${CF_KV_NAMESPACE_ID}/values/rules" \
-            -H "Authorization: Bearer ${CF_API_TOKEN}" \
-            -o rules/rules.json
-          echo "Fetched rules v$(node -e "const r=require('./rules/rules.json');console.log(r.version)")"
+      - name: Restore human eval corpus
+        uses: actions/cache@v4
+        with:
+          path: .corpus/human.jsonl
+          key: human-corpus-${{ hashFiles('config/eval-human-sources.json', 'scripts/corpus/blocks.mjs') }}
+
+      - name: Fetch human eval corpus
+        run: node scripts/corpus/fetch-human.mjs --min-docs 400
 
       - name: Run validation
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/validate.mjs
 
+      # The false-positive gate. Rules that flag too much pre-2022 human
+      # writing never reach Cloudflare KV.
+      - name: Eval gate
+        run: node scripts/eval.mjs --rules rules/rules.json --engine both --split test --gate config/eval-gate.json
+
+      - name: Commit rules and validation ledger
+        run: |
+          git config user.name "d-slop-bot"
+          git config user.email "bot@d-slop"
+          git add rules/rules.json config/validated-candidates.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(rules): validate candidates $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
       - name: Push rules to Cloudflare KV
+        if: github.ref == 'refs/heads/master'
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
         run: |
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" -X PUT \
-            "https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/storage/kv/namespaces/${CF_KV_NAMESPACE_ID}/values/rules" \
+          KV="https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/storage/kv/namespaces/${CF_KV_NAMESPACE_ID}/values/rules"
+          curl -sf "$KV" -H "Authorization: Bearer ${CF_API_TOKEN}" -o /tmp/kv-rules.json || echo '{"version":0}' > /tmp/kv-rules.json
+          LIVE=$(node -e "console.log(require('/tmp/kv-rules.json').version)")
+          NEW=$(node -e "console.log(require('./rules/rules.json').version)")
+          if [ "$NEW" -le "$LIVE" ]; then
+            echo "KV already has v${LIVE}; repo has v${NEW}. Nothing to push."
+            exit 0
+          fi
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" -X PUT "$KV" \
             -H "Authorization: Bearer ${CF_API_TOKEN}" \
             -H "Content-Type: application/json" \
             --data-binary @rules/rules.json)
@@ -56,14 +82,13 @@ jobs:
             echo "KV push failed with HTTP $STATUS"
             exit 1
           fi
-          VERSION=$(node -e "const r=require('./rules/rules.json');console.log(r.version)")
-          echo "Pushed rules v${VERSION} to Cloudflare KV"
+          echo "Pushed rules v${NEW} to Cloudflare KV (was v${LIVE})"
 
       - name: Summary
         if: always()
         run: |
           echo "## Validation Run" >> $GITHUB_STEP_SUMMARY
-          VERSION=$(node -e "const r=require('./rules/rules.json');console.log(r.version)" 2>/dev/null || echo "unknown")
-          COUNT=$(node -e "const r=require('./rules/rules.json');console.log(r.signals.phraseMatch.phrases.length)" 2>/dev/null || echo "unknown")
+          VERSION=$(node -e "console.log(require('./rules/rules.json').version)" 2>/dev/null || echo "unknown")
+          COUNT=$(node -e "console.log(require('./rules/rules.json').signals.phraseMatch.phrases.length)" 2>/dev/null || echo "unknown")
           echo "- rules.json version: $VERSION" >> $GITHUB_STEP_SUMMARY
-          echo "- Total phrases: $COUNT" >> $GITHUB_STEP_SUMMARY
+          echo "- Legacy phrases: $COUNT" >> $GITHUB_STEP_SUMMARY

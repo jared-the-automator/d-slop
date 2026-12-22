@@ -1,0 +1,9 @@
+{
+  "note": "Stylistic words and phrases that the 2026 eval corpus models overuse. Candidates were picked by hand from the calibration split's top n-grams, excluding topic words. calibrate.mjs keeps a term only if the calibration split shows ratio >= 5 across >= 3 models.",
+  "terms": [
+    "feels", "matters", "broader", "quiet", "clarity", "moments", "roughly", "honest", "honestly", "curiosity",
+    "merely", "willingness", "uncomfortable", "deeper", "reflects", "truth", "absence", "genuinely", "crucial",
+    "meaningful", "isn't just", "not merely", "honest about", "a quiet", "can feel", "but because", "not because",
+    "the opposite", "happens when", "a sense of", "can become", "went wrong", "here's what", "isn't about"
+  ]
+}

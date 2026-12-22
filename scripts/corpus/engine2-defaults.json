@@ -1,0 +1,136 @@
+{
+  "minFamilies": 1,
+  "familyFloor": 0.5,
+  "families": {
+    "vocab": {
+      "weight": 0.2,
+      "minDistinct": 1,
+      "densityCap": 2,
+      "terms": []
+    },
+    "phrases": {
+      "weight": 0.3,
+      "perHit": 0.5
+    },
+    "structure": {
+      "weight": 0.25,
+      "cap": 1.2,
+      "patterns": {
+        "notJustBut": 0.5,
+        "notXItsY": 0.6,
+        "notXSentenceY": 0.6,
+        "noNoJust": 0.8,
+        "ratherThanOpener": 0.4,
+        "rhetoricalReveal": 0.8,
+        "copulaAvoid": 0.4,
+        "significanceTail": 0.6,
+        "legacyPuffery": 0.6,
+        "vagueAttribution": 0.3,
+        "emojiBullet": 0.5,
+        "ruleOfThree": 0.3
+      }
+    },
+    "chatbot": {
+      "weight": 0.3,
+      "standaloneAt": 1,
+      "phrases": [
+        {
+          "term": "as an ai language model",
+          "weight": 1
+        },
+        {
+          "term": "as a large language model",
+          "weight": 1
+        },
+        {
+          "term": "my knowledge cutoff",
+          "weight": 1
+        },
+        {
+          "term": "as of my last update",
+          "weight": 1
+        },
+        {
+          "term": "i don't have access to real-time",
+          "weight": 1
+        },
+        {
+          "term": "you're absolutely right",
+          "weight": 0.8
+        },
+        {
+          "term": "would you like me to",
+          "weight": 0.8
+        },
+        {
+          "term": "let me know if you'd like",
+          "weight": 0.6
+        },
+        {
+          "term": "let me know if you need",
+          "weight": 0.5
+        },
+        {
+          "term": "i hope this helps",
+          "weight": 0.6
+        },
+        {
+          "term": "hope this helps",
+          "weight": 0.4
+        },
+        {
+          "term": "great question",
+          "weight": 0.6
+        },
+        {
+          "term": "certainly!",
+          "weight": 0.6
+        },
+        {
+          "term": "absolutely!",
+          "weight": 0.5
+        },
+        {
+          "term": "here's a breakdown",
+          "weight": 0.5
+        },
+        {
+          "term": "here is a breakdown",
+          "weight": 0.5
+        },
+        {
+          "term": "feel free to",
+          "weight": 0.3
+        },
+        {
+          "term": "happy to help",
+          "weight": 0.4
+        },
+        {
+          "term": "[insert",
+          "weight": 1
+        },
+        {
+          "term": "[your name]",
+          "weight": 1
+        }
+      ]
+    },
+    "rhythm": {
+      "weight": 0.05,
+      "uniformityThreshold": 0.35,
+      "minSentences": 3
+    },
+    "punctuation": {
+      "weight": 0.2,
+      "densityThreshold": 0.04
+    },
+    "closers": {
+      "weight": 0.05
+    },
+    "lists": {
+      "weight": 0.05,
+      "varianceThreshold": 0.25
+    }
+  }
+}
