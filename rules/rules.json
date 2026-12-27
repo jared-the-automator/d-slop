@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "threshold": 0.2,
   "signals": {
     "phraseMatch": {
@@ -40,7 +40,16 @@
         "best practices",
         "plays a crucial role",
         "play a crucial role",
-        "in this guide"
+        "in this guide",
+        "in the traditional sense",
+        "not just a",
+        "characterized by",
+        "a crucial",
+        "a final",
+        "shaped by",
+        "a practical",
+        "a structured",
+        "and honestly"
       ]
     },
     "burstiness": {
